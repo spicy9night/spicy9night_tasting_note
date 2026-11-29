@@ -3,15 +3,16 @@
 # update history
 | 新增日期   | 品飲日期    | 酒 款                                              | 風味概述                        | 筆記      |
 |------------|-------------|----------------------------------------------------|---------------------------------|-----------|
+| 2026.11.29 | 2026.11.29  | Cask Strength Collection Brora Signatory Vintage 1981 26yo Sherry Butt 57.1% | 初聞有桃子、胭脂與一點像鐵鏽般的血味，稍微放置後，水蜜桃香氣一下子大幅綻放，甜美又奔放。 入口有葡萄乾、水蜜桃水果茶與無花果的甜香，接著浮出玫瑰花香。果香與花香展現得很飽滿。 一開始的風味稍微有些雜，放一會兒後便逐漸奔放，水果與花香越來越清楚，尾段還帶著一點細微的蠟質感。層次有趣、變化明顯，是一支值得慢慢等待它打開的 Brora。 | [Note](./Whisky/Brora/Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1/README.md) |
 | 2026.11.23 | 2026.11.23  | BLUE HANGER 13TH BBR 45.6% | 柑橘皮油的清新氣息一打開就撲鼻而來，伴隨著些許硫磺氣息，底下還有濃郁的麥芽糖香。 入口先是各種有點雜亂的風味交織，稍微緩和後，柳橙果汁般的甜酸感逐漸浮現。 這款由 BBR 裝瓶的 Blue Hanger 第十三版，是一款 45.6% 的 Blended Malt，據資料共裝瓶 3,000 瓶。酒裡的味道相當豐富，喜歡與不喜歡的元素都很鮮明；只是油脂感不足，酒精感因此比較突出，口感也稍嫌淡薄。 | [Note](./Whisky/BBR/BBR_Blue-Hanger-13th_45-6/README.md) |
 | 2026.11.18 | 2026.11.18  | The Classic Range Speyside BBR 44.2% | 剛開瓶時酒精氣息比較明顯，稍微醒酒後，稻草與軟柿子的氣味慢慢浮現，尾端帶著一點淡淡的煙燻感。 酒體偏烈，年輕感很直接，入口有黃金糖的甜味，接著轉出木頭香氣；整體風味比較簡單。 這款由 BBR 裝瓶、隸屬 The Classic Range 的 Speyside Blended Malt，以 44.2% 酒精濃度呈現。剛開瓶時有些中式白酒般的氣味，放一會兒後會順一些；不過整體表現仍偏單薄，適合讓它多透透氣再喝。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Speyside_44-2/README.md) |
-| 2026.11.17 | 2026.11.17  | Sweet,fruity&mellow_105.44_Honey Jam Tormore SMWS 1998 35yo Refill ex-bourbon HHD 48.1% | 白桃、麥芽糖與麵包香交疊，甜美柔和，帶著清爽的果香。 入口是帶有茶感的白桃，果味稍微收斂，隱約透出淡淡胭脂香；酒體滑順。 味道不算特別張揚，但柔順香甜，白桃與淡淡茶感喝來舒服。與其說像濃稠的蜂蜜果醬，我更覺得像稀釋的蜂蜜水，清清甜甜，適合慢慢品飲。 | [Note](./Whisky/Tormore/Tormore_SMWS_Sweet,fruity&mellow_105.44_Honey-Jam_1998_35yo_Refill-ex-bourbon-HHD_48-1/README.md) |
     
 <details>
 <summary>Show All</summary>
 
 | 新增日期    | 品飲日期    | 酒 款                                | 風味概述                        | 筆記      |
 |-------------|-------------|--------------------------------------|---------------------------------|-----------|
+| 2026.11.17 | 2026.11.17  | Sweet,fruity&mellow_105.44_Honey Jam Tormore SMWS 1998 35yo Refill ex-bourbon HHD 48.1% | 白桃、麥芽糖與麵包香交疊，甜美柔和，帶著清爽的果香。 入口是帶有茶感的白桃，果味稍微收斂，隱約透出淡淡胭脂香；酒體滑順。 味道不算特別張揚，但柔順香甜，白桃與淡淡茶感喝來舒服。與其說像濃稠的蜂蜜果醬，我更覺得像稀釋的蜂蜜水，清清甜甜，適合慢慢品飲。 | [Note](./Whisky/Tormore/Tormore_SMWS_Sweet,fruity&mellow_105.44_Honey-Jam_1998_35yo_Refill-ex-bourbon-HHD_48-1/README.md) |
 | 2026.11.16 | 2026.11.16  | Limited Release No. 51 Springbank Saltire 1991 31yo Refill Bourbon 48.3% | 水蜜桃與梅子的果香清楚，甜美之中帶著一點柔和的酸香，聞起來清新討喜。 入口是鮮甜的水蜜桃，接著浮出些許烤麵包香氣；丹寧感舒服，不會搶走果味的風采。這款 31 年的單一麥芽威士忌由 Saltire 裝瓶，使用 Refill Bourbon 桶熟成，以 48.3% 裝瓶，酒體與風味都顯得柔順而有層次。 果味十足，水蜜桃特別明顯，酸甜感拿捏得剛剛好，像是在喝一杯清爽的水果茶。喝起來輕鬆又舒服。 | [Note](./Whisky/Springbank/Springbank_Saltire_Limited-Release-No-51_1991_31yo_Refill-Bourbon_48-3/README.md) |
 | 2026.09.18 | 2026.9.18  | Fettercairn  Scotia Royale 1976 35yo Bourbon Casks 50.6% | 強烈的硫與泡泡膠氣息先行，隨後慢慢打開出成熟熱帶果實的甜香，桃子與哈密瓜的果香在杯中漸漸浮現。 味道非常濃郁，油脂感豐富但仍帶有明顯的新酒感；入口像是滾燙的鼎泰豐湯包在嘴裡，辣口但又香，桃子與哈密瓜的果甜與略帶辛感的橡木互相交織，50.6% 的酒精度讓香氣與口感更為直接有力。 剛開瓶時有較明顯的琉味與臭味，但放一會兒後香氣大幅爆發、變化豐富，成熟水果味道非常濃烈，是一支既有力量又有趣味性的 1976 年 Fettercairn單一麥芽。 | [Note](./Whisky/Fettercairn/Fettercairn_-Scotia-Royale_1976_35yo_Bourbon-Casks_50-6/README.md) |
 | 2026.07.27 | 2026.7.27  | Omar OB 柳丁桶 56% | 柳丁皮油非常突出，聞起來像是剛削下來的柳丁皮與果皮精油，帶著濃烈的柑橘油脂感，還有一點乾果與成熟果香的底蘊，這支 OB 裝瓶的 Omar 在香氣上就很有辨識度。 入口後是百分百橘子感冒糖漿的感覺，甜中帶著濃厚的柑橘果味與皮脂感，像是把橘子皮、果肉和糖分一起壓縮成一口厚實的果醬。作為 56% 的 Single Malt，酒精的推力把這種柳丁桶帶來的果香和油感拉得更明顯，口感相當鮮明。 這次喝到的版本確實有點太偏向皮油與感冒糖漿的方向，讓整體風格比我印象中更重，也少了一些更像橘子果實本身的清爽與層次。雖然這樣的表現很有個性，但對我來說還是偏極端了一些，倒也因此成為一次很難忘的品飲記錄。 | [Note](./Whisky/Omar/Omar_OB_柳丁桶_56-0/README.md) |
@@ -313,6 +314,13 @@
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Braeval\README.md">📂 Braeval</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Braeval\Braeval_OB_NA_26yo_NA_52-1\README.md">📄 Braeval_OB_NA_26yo_NA_52-1</a>
+
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\Brora\README.md">📂 Brora</a></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Brora\Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1\README.md">📄 Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1</a>
 
 </details>
 
