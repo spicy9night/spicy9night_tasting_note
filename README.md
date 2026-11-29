@@ -201,11 +201,6 @@
 </details>
 
 <details>
-<summary><a href=".\Omar\README.md">📁 Omar</a></summary>
-
-</details>
-
-<details>
 <summary><a href=".\Whisky\README.md">📁 Whisky</a></summary>
 
 <details>
@@ -407,19 +402,6 @@
 </details>
 
 <details>
-<summary>&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\README.md">📂 GlenRothes</a></summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7\README.md">📄 Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9\README.md">📄 Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_WhiskyFind_1996_26yo_HHD_50-5\README.md">📄 Glenrothes_WhiskyFind_1996_26yo_HHD_50-5</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9\README.md">📄 Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9</a>
-
-</details>
-
-<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Glen_Elgin\README.md">📂 Glen_Elgin</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glen_Elgin\Glen-Elgin_HKWHISKY_老夫子_2010_11yo_Refill-Sherry-Butt_54-2\README.md">📄 Glen-Elgin_HKWHISKY_老夫子_2010_11yo_Refill-Sherry-Butt_54-2</a>
@@ -534,6 +516,19 @@
 </details>
 
 <details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\README.md">📂 Glenrothes</a></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7\README.md">📄 Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9\README.md">📄 Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_WhiskyFind_1996_26yo_HHD_50-5\README.md">📄 Glenrothes_WhiskyFind_1996_26yo_HHD_50-5</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9\README.md">📄 Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9</a>
+
+</details>
+
+<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Highland_Park\README.md">📂 Highland_Park</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Highland_Park\Highland-Park_Edition-Spirits_The-First-Editions_1996_17yo_HHD_54-1\README.md">📄 Highland-Park_Edition-Spirits_The-First-Editions_1996_17yo_HHD_54-1</a>
@@ -634,16 +629,6 @@
 </details>
 
 <details>
-<summary>&nbsp;&nbsp;<a href=".\Whisky\Miyashita\README.md">📂 Miyashita</a></summary>
-
-<details>
-<summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Miyashita\Miyashita_OB_百世不磨_Bourbon+Mizunara\README.md">📂 Miyashita_OB_百世不磨_Bourbon+Mizunara</a></summary>
-
-</details>
-
-</details>
-
-<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Mortlach\README.md">📂 Mortlach</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Mortlach\Mortlach_SMWS_76.157_Behold-The-Beast_Deep-rich-and-dried-fruit_2006_18yo_1st-Oloroso-butt_54-3\README.md">📄 Mortlach_SMWS_76.157_Behold-The-Beast_Deep-rich-and-dried-fruit_2006_18yo_1st-Oloroso-butt_54-3</a>
@@ -720,11 +705,6 @@
 
 <details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Speyside\README.md">📂 Speyside</a></summary>
-
-<details>
-<summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Speyside\BBR_The-Classic-Range_Speyside_44-2\README.md">📂 BBR_The-Classic-Range_Speyside_44-2</a></summary>
-
-</details>
 
 <details>
 <summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Speyside\Speyside_WhiskyFind_2015_9yo_Bourbon_53-5\README.md">📂 Speyside_WhiskyFind_2015_9yo_Bourbon_53-5</a></summary>
