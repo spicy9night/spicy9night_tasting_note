@@ -3,15 +3,16 @@
 # update history
 | 新增日期   | 品飲日期    | 酒 款                                              | 風味概述                        | 筆記      |
 |------------|-------------|----------------------------------------------------|---------------------------------|-----------|
+| 2026.12.08 | 2026.12.8  | Cask Strength Collection St. Magdalene Signatory Vintage 1975 30yo HHD 47.7% | 啤酒香中帶著很明顯但是不濃郁的中式白酒、高粱氣息，香氣濃得很有存在感，隔著一段距離也能聞到。 入口是帶花香的粉感，接著浮出花生與奶油，油脂感恰到好處，酒體則相當渾厚。 這支 St. Magdalene 1975 年單一麥芽由 Signatory Vintage 裝瓶，屬於 Cask Strength Collection，使用 HHD 桶熟成，30 年酒齡、47.7% 酒精濃度，全球僅 280 瓶。最令人印象深刻的是香氣擴散得又快又遠，不過也消散得很快；趁香氣還在時趕緊享用，正是這杯酒的節奏。 | [Note](./Whisky/St.Magdalene/St.Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7/README.md) |
 | 2026.12.07 | 2026.12.07  | Clynelish Malts of Scotland 2008 17yo Bourbon Barrel 56.9% | 先是水梨、蘋果、柿子與鳳梨釋迦的果香，接著浮出薄荷和檸檬皮油；稍微放一會兒，熟悉的蠟質感才慢慢展開。 酒液在杯中越放越甜，舌頭兩側有油脂般的觸感，包著水蜜桃與淡淡茶香，間或透出迷迭香般的辛香料氣息；尾韻以一抹蜜檸檬輕輕收尾。 每個階段的風味都出乎意料，卻沒有突兀的雜味；從果香、蠟感到草本辛香一路變化，令人忍不住想慢慢品味，表現非常出色。 | [Note](./Whisky/Clynelish/Clynelish_Malts-of-Scotland_2008_17yo_Bourbon-Barrel_56-9/README.md) |
 | 2026.11.30 | 2026.11.30  | The Classic Range BBR Peated Cask Matured 44.2% | 帶著一點香檳般的清爽氣息，接著浮現淡淡香草香，整體輕柔簡單。 入口像水果糖，甜甜的果香直接而討喜。 整體風味相當清淡，倒是沒有明顯酒精臭；不追求複雜度的話，作為輕鬆聊天、甚至拚酒時的酒款也挺合適。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Peated-Cask-Matured_44-2/README.md) |
-| 2026.11.29 | 2026.11.29  | Cask Strength Collection Brora Signatory Vintage 1981 26yo Sherry Butt 57.1% | 初聞有桃子、胭脂與一點像鐵鏽般的血味，稍微放置後，水蜜桃香氣一下子大幅綻放，甜美又奔放。 入口有葡萄乾、水蜜桃水果茶與無花果的甜香，接著浮出玫瑰花香。果香與花香展現得很飽滿。 一開始的風味稍微有些雜，放一會兒後便逐漸奔放，水果與花香越來越清楚，尾段還帶著一點細微的蠟質感。層次有趣、變化明顯，是一支值得慢慢等待它打開的 Brora。 | [Note](./Whisky/Brora/Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1/README.md) |
     
 <details>
 <summary>Show All</summary>
 
 | 新增日期    | 品飲日期    | 酒 款                                | 風味概述                        | 筆記      |
 |-------------|-------------|--------------------------------------|---------------------------------|-----------|
+| 2026.11.29 | 2026.11.29  | Cask Strength Collection Brora Signatory Vintage 1981 26yo Sherry Butt 57.1% | 初聞有桃子、胭脂與一點像鐵鏽般的血味，稍微放置後，水蜜桃香氣一下子大幅綻放，甜美又奔放。 入口有葡萄乾、水蜜桃水果茶與無花果的甜香，接著浮出玫瑰花香。果香與花香展現得很飽滿。 一開始的風味稍微有些雜，放一會兒後便逐漸奔放，水果與花香越來越清楚，尾段還帶著一點細微的蠟質感。層次有趣、變化明顯，是一支值得慢慢等待它打開的 Brora。 | [Note](./Whisky/Brora/Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1/README.md) |
 | 2026.11.23 | 2026.11.23  | BLUE HANGER 13TH BBR 45.6% | 柑橘皮油的清新氣息一打開就撲鼻而來，伴隨著些許硫磺氣息，底下還有濃郁的麥芽糖香。 入口先是各種有點雜亂的風味交織，稍微緩和後，柳橙果汁般的甜酸感逐漸浮現。 這款由 BBR 裝瓶的 Blue Hanger 第十三版，是一款 45.6% 的 Blended Malt，據資料共裝瓶 3,000 瓶。酒裡的味道相當豐富，喜歡與不喜歡的元素都很鮮明；只是油脂感不足，酒精感因此比較突出，口感也稍嫌淡薄。 | [Note](./Whisky/BBR/BBR_Blue-Hanger-13th_45-6/README.md) |
 | 2026.11.18 | 2026.11.18  | The Classic Range Speyside BBR 44.2% | 剛開瓶時酒精氣息比較明顯，稍微醒酒後，稻草與軟柿子的氣味慢慢浮現，尾端帶著一點淡淡的煙燻感。 酒體偏烈，年輕感很直接，入口有黃金糖的甜味，接著轉出木頭香氣；整體風味比較簡單。 這款由 BBR 裝瓶、隸屬 The Classic Range 的 Speyside Blended Malt，以 44.2% 酒精濃度呈現。剛開瓶時有些中式白酒般的氣味，放一會兒後會順一些；不過整體表現仍偏單薄，適合讓它多透透氣再喝。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Speyside_44-2/README.md) |
 | 2026.11.17 | 2026.11.17  | Sweet,fruity&mellow_105.44_Honey Jam Tormore SMWS 1998 35yo Refill ex-bourbon HHD 48.1% | 白桃、麥芽糖與麵包香交疊，甜美柔和，帶著清爽的果香。 入口是帶有茶感的白桃，果味稍微收斂，隱約透出淡淡胭脂香；酒體滑順。 味道不算特別張揚，但柔順香甜，白桃與淡淡茶感喝來舒服。與其說像濃稠的蜂蜜果醬，我更覺得像稀釋的蜂蜜水，清清甜甜，適合慢慢品飲。 | [Note](./Whisky/Tormore/Tormore_SMWS_Sweet,fruity&mellow_105.44_Honey-Jam_1998_35yo_Refill-ex-bourbon-HHD_48-1/README.md) |
@@ -189,6 +190,16 @@
 </details>
 
 <details>
+<summary><a href=".\Distillery\README.md">📁 Distillery</a></summary>
+
+<details>
+<summary>&nbsp;&nbsp;<a href=".\Distillery\St.-Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7\README.md">📂 St.-Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7</a></summary>
+
+</details>
+
+</details>
+
+<details>
 <summary><a href=".\Gin\README.md">📁 Gin</a></summary>
 
 <details>
@@ -200,6 +211,11 @@
 </details>
 
 </details>
+
+</details>
+
+<details>
+<summary><a href=".\Omar\README.md">📁 Omar</a></summary>
 
 </details>
 
@@ -416,6 +432,19 @@
 </details>
 
 <details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\README.md">📂 GlenRothes</a></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7\README.md">📄 Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9\README.md">📄 Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_WhiskyFind_1996_26yo_HHD_50-5\README.md">📄 Glenrothes_WhiskyFind_1996_26yo_HHD_50-5</a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\GlenRothes\Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9\README.md">📄 Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9</a>
+
+</details>
+
+<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Glen_Elgin\README.md">📂 Glen_Elgin</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glen_Elgin\Glen-Elgin_HKWHISKY_老夫子_2010_11yo_Refill-Sherry-Butt_54-2\README.md">📄 Glen-Elgin_HKWHISKY_老夫子_2010_11yo_Refill-Sherry-Butt_54-2</a>
@@ -530,19 +559,6 @@
 </details>
 
 <details>
-<summary>&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\README.md">📂 Glenrothes</a></summary>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7\README.md">📄 Glenrothes_The-Whisky-Agency_1992_31yo_HHD_50-7</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9\README.md">📄 Glenrothes_Thompson-Bro-s_1997_24yo_HHD_48-9</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_WhiskyFind_1996_26yo_HHD_50-5\README.md">📄 Glenrothes_WhiskyFind_1996_26yo_HHD_50-5</a>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Glenrothes\Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9\README.md">📄 Glenrothes_WhiskyFind_1997_26yo_Armagnac_53-9</a>
-
-</details>
-
-<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Highland_Park\README.md">📂 Highland_Park</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Highland_Park\Highland-Park_Edition-Spirits_The-First-Editions_1996_17yo_HHD_54-1\README.md">📄 Highland-Park_Edition-Spirits_The-First-Editions_1996_17yo_HHD_54-1</a>
@@ -643,6 +659,16 @@
 </details>
 
 <details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\Miyashita\README.md">📂 Miyashita</a></summary>
+
+<details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Miyashita\Miyashita_OB_百世不磨_Bourbon+Mizunara\README.md">📂 Miyashita_OB_百世不磨_Bourbon+Mizunara</a></summary>
+
+</details>
+
+</details>
+
+<details>
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Mortlach\README.md">📂 Mortlach</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Mortlach\Mortlach_SMWS_76.157_Behold-The-Beast_Deep-rich-and-dried-fruit_2006_18yo_1st-Oloroso-butt_54-3\README.md">📄 Mortlach_SMWS_76.157_Behold-The-Beast_Deep-rich-and-dried-fruit_2006_18yo_1st-Oloroso-butt_54-3</a>
@@ -721,6 +747,11 @@
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Speyside\README.md">📂 Speyside</a></summary>
 
 <details>
+<summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Speyside\BBR_The-Classic-Range_Speyside_44-2\README.md">📂 BBR_The-Classic-Range_Speyside_44-2</a></summary>
+
+</details>
+
+<details>
 <summary>&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Speyside\Speyside_WhiskyFind_2015_9yo_Bourbon_53-5\README.md">📂 Speyside_WhiskyFind_2015_9yo_Bourbon_53-5</a></summary>
 
 </details>
@@ -735,6 +766,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Springbank\Springbank_Saltire_Limited-Release-No-51_1991_31yo_Refill-Bourbon_48-3\README.md">📄 Springbank_Saltire_Limited-Release-No-51_1991_31yo_Refill-Bourbon_48-3</a>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Springbank\Springbank_Whisky-Concerto_Cask-Le-Sens_1993_31yo_2nd-Fill-Oloroso-Octave_44-3\README.md">📄 Springbank_Whisky-Concerto_Cask-Le-Sens_1993_31yo_2nd-Fill-Oloroso-Octave_44-3</a>
+
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\St.Magdalene\README.md">📂 St.Magdalene</a></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\St.Magdalene\St.Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7\README.md">📄 St.Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7</a>
 
 </details>
 
@@ -766,11 +804,6 @@
 
 <details>
 <summary><a href=".\__pycache__\README.md">📁 __pycache__</a></summary>
-
-</details>
-
-<details>
-<summary><a href=".\generated\README.md">📁 generated</a></summary>
 
 </details>
 
