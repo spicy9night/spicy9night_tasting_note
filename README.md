@@ -3,15 +3,16 @@
 # update history
 | 新增日期   | 品飲日期    | 酒 款                                              | 風味概述                        | 筆記      |
 |------------|-------------|----------------------------------------------------|---------------------------------|-----------|
+| 2026.12.10 | 2026.12.10  | Original Cask Strength Laphroaig OB 2005 10yo 55.7% | 剛聞到時硫味很明顯，讓人有點傻眼；在杯中放了一陣子後，紅色木頭的香氣才慢慢浮現，整體也逐漸柔和開來。 新酒感很突出，入口辛辣直接，需要多留一些時間醒酒。等酒液舒展後，成熟水果的甜香才慢慢出現，伴隨鮮甜的油脂感與奶油香氣。 ![alt text](PXL_20260523_103159293.MP.jpg)味道和口感都不錯，質地尤其討喜，只是剛開始新酒感與辛辣感較強，耐心醒開後才更能享受成熟果香與奶油油脂感。 | [Note](./Whisky/Laphroaig/Laphroaig_OB_Original-Cask-Strength_2005_10yo_55-7/README.md) |
 | 2026.12.08 | 2026.12.8  | Cask Strength Collection St. Magdalene Signatory Vintage 1975 30yo HHD 47.7% | 啤酒香中帶著很明顯但是不濃郁的中式白酒、高粱氣息，香氣濃得很有存在感，隔著一段距離也能聞到。 入口是帶花香的粉感，接著浮出花生與奶油，油脂感恰到好處，酒體則相當渾厚。 這支 St. Magdalene 1975 年單一麥芽由 Signatory Vintage 裝瓶，屬於 Cask Strength Collection，使用 HHD 桶熟成，30 年酒齡、47.7% 酒精濃度，全球僅 280 瓶。最令人印象深刻的是香氣擴散得又快又遠，不過也消散得很快；趁香氣還在時趕緊享用，正是這杯酒的節奏。 | [Note](./Whisky/St.Magdalene/St.Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7/README.md) |
 | 2026.12.07 | 2026.12.07  | Clynelish Malts of Scotland 2008 17yo Bourbon Barrel 56.9% | 先是水梨、蘋果、柿子與鳳梨釋迦的果香，接著浮出薄荷和檸檬皮油；稍微放一會兒，熟悉的蠟質感才慢慢展開。 酒液在杯中越放越甜，舌頭兩側有油脂般的觸感，包著水蜜桃與淡淡茶香，間或透出迷迭香般的辛香料氣息；尾韻以一抹蜜檸檬輕輕收尾。 每個階段的風味都出乎意料，卻沒有突兀的雜味；從果香、蠟感到草本辛香一路變化，令人忍不住想慢慢品味，表現非常出色。 | [Note](./Whisky/Clynelish/Clynelish_Malts-of-Scotland_2008_17yo_Bourbon-Barrel_56-9/README.md) |
-| 2026.11.30 | 2026.11.30  | The Classic Range BBR Peated Cask Matured 44.2% | 帶著一點香檳般的清爽氣息，接著浮現淡淡香草香，整體輕柔簡單。 入口像水果糖，甜甜的果香直接而討喜。 整體風味相當清淡，倒是沒有明顯酒精臭；不追求複雜度的話，作為輕鬆聊天、甚至拚酒時的酒款也挺合適。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Peated-Cask-Matured_44-2/README.md) |
     
 <details>
 <summary>Show All</summary>
 
 | 新增日期    | 品飲日期    | 酒 款                                | 風味概述                        | 筆記      |
 |-------------|-------------|--------------------------------------|---------------------------------|-----------|
+| 2026.11.30 | 2026.11.30  | The Classic Range BBR Peated Cask Matured 44.2% | 帶著一點香檳般的清爽氣息，接著浮現淡淡香草香，整體輕柔簡單。 入口像水果糖，甜甜的果香直接而討喜。 整體風味相當清淡，倒是沒有明顯酒精臭；不追求複雜度的話，作為輕鬆聊天、甚至拚酒時的酒款也挺合適。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Peated-Cask-Matured_44-2/README.md) |
 | 2026.11.29 | 2026.11.29  | Cask Strength Collection Brora Signatory Vintage 1981 26yo Sherry Butt 57.1% | 初聞有桃子、胭脂與一點像鐵鏽般的血味，稍微放置後，水蜜桃香氣一下子大幅綻放，甜美又奔放。 入口有葡萄乾、水蜜桃水果茶與無花果的甜香，接著浮出玫瑰花香。果香與花香展現得很飽滿。 一開始的風味稍微有些雜，放一會兒後便逐漸奔放，水果與花香越來越清楚，尾段還帶著一點細微的蠟質感。層次有趣、變化明顯，是一支值得慢慢等待它打開的 Brora。 | [Note](./Whisky/Brora/Brora_Signatory-Vintage_Cask-Strength-Collection_1981_26yo_Sherry-Butt_57-1/README.md) |
 | 2026.11.23 | 2026.11.23  | BLUE HANGER 13TH BBR 45.6% | 柑橘皮油的清新氣息一打開就撲鼻而來，伴隨著些許硫磺氣息，底下還有濃郁的麥芽糖香。 入口先是各種有點雜亂的風味交織，稍微緩和後，柳橙果汁般的甜酸感逐漸浮現。 這款由 BBR 裝瓶的 Blue Hanger 第十三版，是一款 45.6% 的 Blended Malt，據資料共裝瓶 3,000 瓶。酒裡的味道相當豐富，喜歡與不喜歡的元素都很鮮明；只是油脂感不足，酒精感因此比較突出，口感也稍嫌淡薄。 | [Note](./Whisky/BBR/BBR_Blue-Hanger-13th_45-6/README.md) |
 | 2026.11.18 | 2026.11.18  | The Classic Range Speyside BBR 44.2% | 剛開瓶時酒精氣息比較明顯，稍微醒酒後，稻草與軟柿子的氣味慢慢浮現，尾端帶著一點淡淡的煙燻感。 酒體偏烈，年輕感很直接，入口有黃金糖的甜味，接著轉出木頭香氣；整體風味比較簡單。 這款由 BBR 裝瓶、隸屬 The Classic Range 的 Speyside Blended Malt，以 44.2% 酒精濃度呈現。剛開瓶時有些中式白酒般的氣味，放一會兒後會順一些；不過整體表現仍偏單薄，適合讓它多透透氣再喝。 | [Note](./Whisky/BBR/BBR_The-Classic-Range_Speyside_44-2/README.md) |
@@ -184,16 +185,6 @@
 <summary>&nbsp;&nbsp;<a href=".\Brandy\The_Whisky_Jury\README.md">📂 The_Whisky_Jury</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Brandy\The_Whisky_Jury\The-Whisky-Jury_Cognac-Famille-Cabanne_Petite-Champagne_1968_55yo_55.7\README.md">📄 The-Whisky-Jury_Cognac-Famille-Cabanne_Petite-Champagne_1968_55yo_55.7</a>
-
-</details>
-
-</details>
-
-<details>
-<summary><a href=".\Distillery\README.md">📁 Distillery</a></summary>
-
-<details>
-<summary>&nbsp;&nbsp;<a href=".\Distillery\St.-Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7\README.md">📂 St.-Magdalene_Signatory-Vintage_Cask-Strength-Collection_1975_30yo_HHD_47-7</a></summary>
 
 </details>
 
@@ -604,6 +595,13 @@
 <summary>&nbsp;&nbsp;<a href=".\Whisky\Komagatake\README.md">📂 Komagatake</a></summary>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Komagatake\Komagatake_OB_金秋_2017_8yo_Sherry-HHD_56-0\README.md">📄 Komagatake_OB_金秋_2017_8yo_Sherry-HHD_56-0</a>
+
+</details>
+
+<details>
+<summary>&nbsp;&nbsp;<a href=".\Whisky\Laphroaig\README.md">📂 Laphroaig</a></summary>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href=".\Whisky\Laphroaig\Laphroaig_OB_Original-Cask-Strength_2005_10yo_55-7\README.md">📄 Laphroaig_OB_Original-Cask-Strength_2005_10yo_55-7</a>
 
 </details>
 
